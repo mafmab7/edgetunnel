@@ -7,3 +7,7 @@ keep_vars = true
 binding = "KV"			#KV绑定名默认不可修改
 id = "77a417b5d0264d36937adb9f2adc6cd8"				#KV数据库id
 # deploy trigger
+[observability.logs]
+enabled = true
+invocation_logs = true
+persist = true
